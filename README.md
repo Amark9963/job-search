@@ -1,41 +1,46 @@
 # Job Search Copilot
 
-I put this together during my own job search. I kept running into two problems. A job would look perfect until I found out the company couldn’t hire where I live. And when I asked ChatGPT to tailor my résumé, it sometimes gave me credit for things a teammate had done.
+**Upload your résumé. Answer a few questions. Let ChatGPT build your job search setup.**
 
-These templates help you check eligibility first and keep a record of what you can honestly claim. You can try the whole workflow with one job description and a regular chat.
+I put this together because I kept finding jobs that looked perfect until I checked where the company could hire. I also wanted ChatGPT to know which parts of a project I’d actually done before it rewrote my résumé.
 
-## Download the starter kit
+## Get started
 
-**[Download Job Search Copilot (.zip)](https://github.com/Amark9963/job-search/raw/refs/heads/main/downloads/Job-Search-Copilot.zip)**
+**1. [Download the starter kit](https://github.com/Amark9963/job-search/raw/refs/heads/main/downloads/Job-Search-Copilot.zip)**
 
-Unzip the folder and open **00-Start-Here.md** in a text editor. Prefer to copy everything from one page? [Read the complete guide](downloads/Job-Search-Copilot.md).
+On a phone? You can use the [single-page guide](downloads/Job-Search-Copilot.md) instead. Copy its contents into ChatGPT or download the raw file.
 
-The [full package](downloads/Job-Search-GitHub.zip) also includes the original README and MIT license. On a GitHub file page, select **Download raw file** to save a copy.
+**2. Open a new ChatGPT chat and attach the kit and your résumé.**
 
-**[Start here](00-Start-Here.md)** · [See a worked example](05-Worked-Example.md)
+Remove private details first. If ChatGPT can't read the ZIP, unzip it and attach the seven numbered files, or use the single-page guide. No résumé yet? Describe your last role or project in a few sentences. Leave the templates blank.
 
-## Try it with one job
+**3. Paste this prompt and answer one question at a time.**
 
-1. Copy the [candidate profile](01-Candidate-Profile.md) and [search strategy](02-Search-Strategy.md) into private notes. Fill in one project and your must-haves. You can add more later.
-2. Paste both into ChatGPT along with the [matching rules](03-Matching-Rules.md), the [setup prompt](00-Start-Here.md#setup-prompt) and a job description.
-3. Ask the question below. Check the answer against the original posting.
+```text
+Set up my Job Search Copilot for me. Read the kit, follow the guided setup instructions in Start Here and use my résumé or work history as your starting point. Tell me if anything is unreadable. Show me a short summary of what you already know, then ask only the first missing question and wait for my answer. Don't make me fill out the templates. Ask before saving or changing anything outside this chat.
+```
 
-> Would you apply for this role in my situation? Show me the exact wording that determines whether I’m eligible. Pick two responsibilities and match them to things I’ve actually done. Tell me where the evidence is missing.
+You might get a question like “You helped roll out a new system. Which part did you handle yourself?” That answer helps separate what you did from what your team did.
 
-If the ad says “remote” but never mentions your country, the location should stay unconfirmed. If you trained people to use a tool that someone else built, your résumé should say you trained them.
+## What you’ll get
 
-## Keep track of your search
+- A [candidate profile](01-Candidate-Profile.md) with examples you can defend in an interview.
+- A [search strategy](02-Search-Strategy.md) with target roles, alternatives and exclusions.
+- [Matching rules](03-Matching-Rules.md) that check eligibility before ranking jobs.
+- A private copy of the [application tracker](06-Application-Tracker.csv) for applications and follow-ups.
 
-Open the [blank tracker](06-Application-Tracker.csv) in Excel or import it into Google Sheets. Use one row per opening. Save the job ID and original link so you can spot a repost. Mark a role as applied only after submitting.
+ChatGPT will guide you through saving these files and trying a job search. Check its summary, correct anything inaccurate and review every application yourself. [See a fictional example](05-Worked-Example.md).
 
-The [daily prompts](04-Daily-Prompts.md) cover finding openings, checking for duplicates, tailoring your résumé, preparing for interviews and starting a fresh chat.
+## Do I need Google Drive or Gmail?
 
-## Before you connect anything
+For the same setup I use, connect Drive for saved documents and Google Sheets, and Gmail for duplicate checks. [Follow the Google setup steps](00-Start-Here.md#google-steps-for-the-user). You handle sign-in and permissions. Access varies by account and workspace. Reading a file doesn't guarantee ChatGPT can edit it.
 
-Gmail and Drive are optional. You can paste relevant rows from your tracker instead. Search, email access and spreadsheet updates depend on the tools and permissions in your chat. Check any claimed edits directly in your sheet.
+You can also keep local copies and attach them in future chats. If browsing is unavailable, paste a job description. This kit contains instructions and templates. It doesn't run searches in the background or submit applications.
 
-Keep filled-in copies private. Never commit your résumé, emails or application history to a public fork. If you find a problem, [open an issue](https://github.com/Amark9963/job-search/issues) using a fictional example.
+## Once you're set up
 
-## License
+Try “Find up to five roles posted in the last 24 hours. Check my tracker for duplicates and show me the original job links.” [More daily prompts and how to resume a search](04-Daily-Prompts.md).
 
-[MIT](LICENSE). Feel free to adapt the templates for your own search.
+Keep personal files out of public repos and issues. If you have feedback, use a fictional example.
+
+[Full ZIP with README and license](downloads/Job-Search-GitHub.zip) · [MIT license](LICENSE)

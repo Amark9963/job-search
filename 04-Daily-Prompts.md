@@ -18,3 +18,6 @@ Use these after setting up the profile, strategy and matching rules.
 
 ## Pick up in a new chat
 > Summarize my active applications, next actions, deadlines, open questions and rule changes. Separate confirmed applications from roles where we only drafted a résumé. Keep private details out of the summary.
+
+## Resume the search with saved files
+> Read my latest Candidate Profile, Search Strategy, Matching Rules and Application Tracker from the private files I attached or linked. Tell me which you could open. Summarize my constraints and the next follow-up. Don't restart setup or change any records. Ask only about missing information that affects today's search.
