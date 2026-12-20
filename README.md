@@ -4,7 +4,15 @@ I put this together during my own job search. I kept running into two problems. 
 
 These templates help you check eligibility first and keep a record of what you can honestly claim. You can try the whole workflow with one job description and a regular chat.
 
-**[Start here](00-Start-Here.md)** · [See a worked example](05-Worked-Example.md) · [Download all files](https://github.com/Amark9963/job-search/archive/refs/heads/main.zip)
+## Download the starter kit
+
+**[Download Job Search Copilot (.zip)](https://github.com/Amark9963/job-search/raw/refs/heads/main/downloads/Job-Search-Copilot.zip)**
+
+Unzip the folder and open **00-Start-Here.md** in a text editor. Prefer to copy everything from one page? [Read the complete guide](downloads/Job-Search-Copilot.md).
+
+The [full package](downloads/Job-Search-GitHub.zip) also includes the original README and MIT license. On a GitHub file page, select **Download raw file** to save a copy.
+
+**[Start here](00-Start-Here.md)** · [See a worked example](05-Worked-Example.md)
 
 ## Try it with one job
 
