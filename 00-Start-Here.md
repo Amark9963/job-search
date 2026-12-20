@@ -9,7 +9,7 @@ You can leave the templates blank. ChatGPT will interview you and fill them in.
 ## Setup prompt
 
 ```text
-Set up my Job Search Copilot for me. Read the kit, follow the guided setup instructions in Start Here and use my résumé or work history as your starting point. Tell me if anything is unreadable. Show me a short summary of what you already know, then ask only the first missing question and wait for my answer. Don't make me fill out the templates. Ask before saving or changing anything outside this chat.
+Set up my Job Search Copilot for me. Read the kit, follow the guided setup instructions in Start Here and use my résumé or work history as your starting point. Tell me if anything is unreadable. Show me a short summary of what you already know, then ask only the first missing question and wait for my answer. Don't make me fill out the templates. Use Google Sheets for my Application Tracker and keep it in my private Job Search Copilot folder in Google Drive. Ask before saving or changing anything outside this chat.
 ```
 
 ## Guided setup instructions for ChatGPT
@@ -31,10 +31,10 @@ Use section 3 as a starting point. Separate deal-breakers from preferences. Expl
 ### 5. Prepare the tracker and private files
 Create a candidate profile, search strategy, matching rules and blank application tracker. Use the 15 headers in section 6 unless the user prefers changes. Suggest stages such as Saved, Shortlisted, Applied, Interview, Offer, Rejected and Withdrawn. Keep one row per opening. A résumé draft does not count as an application.
 
-Offer the user two ways to keep their files. Check your actual tools first.
+Use Google Sheets by default. Check your actual tools first.
 
-- Google Drive setup. Guide the user through the Google steps below. Ask permission to create a private Job Search Copilot folder, three documents and a Google Sheet. Check for an existing setup before creating anything. Reuse an existing tracker only after confirming which one. Never overwrite an existing file or change its sharing settings. If a necessary action isn't available, provide the files and walk the user through the missing step.
-- Local setup. Supply downloadable copies if supported. Otherwise output each document in a separate copyable block and the tracker as CSV. Explain how to save and reattach them.
+- Google Drive setup. Guide the user through the Google steps below. Ask permission to create a private Job Search Copilot folder, three documents and a Google Sheets spreadsheet named **Application Tracker**. For a new tracker, write the headers to A1:O1, freeze row 1 and enable filters if supported. Return the private spreadsheet link. Before creating anything, check for an existing setup. Never reimport the template into a live tracker. Reuse an existing tracker only after confirming which one. Never overwrite an existing file or change its sharing settings. If a necessary action isn't available, provide the files and walk the user through the missing step.
+- If the user prefers to work without Google Sheets, supply downloadable copies if supported. Otherwise output each document in a separate copyable block and the tracker as CSV. Explain how to save and reattach them.
 
 ### 6. Verify the setup
 Read back the saved files if accessible. Report one confirmed fact, a search preference, a deal-breaker if provided and the tracker headers. Report read and write access separately. Only claim a successful write if you verified it. If access is unavailable, say what remains manual. Never insert fictional applications into the live tracker.
@@ -50,7 +50,7 @@ Google Drive keeps your documents and tracker together across chats. Gmail is op
 
 1. Open **Apps** or **Plugins** in ChatGPT. Find **Google Drive**, choose **Connect** and review the requested access. Complete sign-in yourself. Repeat for Gmail only if you want email checks. Never paste passwords or verification codes into a chat.
 2. If ChatGPT cannot save to Drive, create a private folder called **Job Search Copilot** in Google Drive. Upload the three finished documents, or paste each into a separate Google Doc.
-3. To create the tracker manually, open a blank Google Sheet on a computer. Choose **File → Import → Upload** and select the CSV. Import it into a new sheet. Check that Company through Notes appear in separate columns. Move the spreadsheet into your private folder.
+3. To create the tracker manually, open a [blank Google Sheet](https://sheets.new) on a computer and name it **Application Tracker**. Choose **File → Import → Upload** and select `06-Application-Tracker.csv` from the extracted kit. Import it into a new sheet. If you’re using the single-page guide, paste the header line from section 6 into A1 instead and use **Data → Split text to columns** with a comma separator. Check that Company through Notes appear in separate columns. Move the spreadsheet into your private folder.
 4. Share the file names or private links in your own chat. Ask ChatGPT to read back one preference and the tracker headers. If it can't open them, attach the documents and a current tracker export instead.
 
 [Google Drive setup help](https://help.openai.com/en/articles/10929079-google-drive-app-and-setup-in-chatgpt) · [ChatGPT apps and availability](https://help.openai.com/en/articles/11487775-apps-in-chatgpt)
